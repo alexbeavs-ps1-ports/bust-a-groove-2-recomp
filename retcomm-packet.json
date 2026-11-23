@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "bust-a-groove-2-psx",
+  "name": "Bust A Groove 2",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "bust-a-groove-2-recomp",
+  "rom_identity": {
+    "crc32": [
+      "c50191c0"
+    ],
+    "md5": [
+      "a91343a99ddc96854a556df6461a1587"
+    ],
+    "sha1": [
+      "451e6a20f719c0cb718c1eea3575f7959627a5bb"
+    ],
+    "disc_serials": [
+      "SLUS-01159"
+    ],
+    "sizes": [
+      612411408
+    ],
+    "filenames": [
+      "Bust A Groove 2 (USA).cue",
+      "Bust A Groove 2 (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "548327a223efe65591adf86826f90aba07465d74ba6754970e942e1fc2e2c3a5"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/bust-a-groove-2-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "bust-a-groove-2-*-windows-x64.zip",
+      "linux-x64": "bust-a-groove-2-*-linux-x64.zip",
+      "macos-arm64": "bust-a-groove-2-*-macos-arm64.zip",
+      "macos-x64": "bust-a-groove-2-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "bust_a_groove_2.exe",
+    "linux": "bust_a_groove_2",
+    "macos": "bust_a_groove_2"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/bust-a-groove-2-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
